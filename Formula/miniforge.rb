@@ -1,17 +1,17 @@
 class Miniforge < Formula
   desc "Autonomous software factory — built on MiniForge Core"
   homepage "https://miniforge.ai"
-  version "2026.12.26.61"
+  version "2026.12.26.62"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/miniforge-ai/miniforge/releases/download/v2026.12.26.61/miniforge-macos-arm64"
-    sha256 "eb4fd064cf249ba39987b15e3714393d330790c1ad620a25fc92ffbc47acf210"
+    url "https://github.com/miniforge-ai/miniforge/releases/download/v2026.12.26.62/miniforge-macos-arm64"
+    sha256 "3a3a25ea57ebeb349c649ecd7c29dec417a7d854a0b6fbc0af570a46efd0ce14"
   end
 
   on_linux do
-    url "https://github.com/miniforge-ai/miniforge/releases/download/v2026.12.26.61/miniforge-linux-x86_64"
-    sha256 "cd820bd3070642c014f3628b21cf04dcddf1dce21ad1d7ffa2aa8dfe07133538"
+    url "https://github.com/miniforge-ai/miniforge/releases/download/v2026.12.26.62/miniforge-linux-x86_64"
+    sha256 "1e4aba361ea460121e3b6f13a07088e64dc4063cea955f09b6f67bd42d50c767"
   end
 
   depends_on "babashka"
